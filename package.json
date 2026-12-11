@@ -1,0 +1,24 @@
+{
+  "name": "find-work",
+  "version": "1.0.0",
+  "description": "Учебный проект: AI-ассистент по поиску работы (LLM, RAG, tool calling, evals, MCP)",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:backend": "pnpm --filter backend start",
+    "dev:client": "pnpm --filter client dev"
+  },
+  "keywords": [
+    "ai-engineering",
+    "llm",
+    "rag",
+    "langgraph",
+    "mcp",
+    "evals",
+    "pgvector"
+  ],
+  "license": "MIT",
+  "packageManager": "pnpm@10.32.1"
+}

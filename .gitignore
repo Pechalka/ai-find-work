@@ -1,0 +1,20 @@
+node_modules
+**/node_modules
+
+**/dist
+**/build
+**/*.tsbuildinfo
+
+# Go-MCP: бинарь собирается локально (pnpm --filter backend mcp:go:build)
+packages/backend/src/mcp/go-mcp/bin/
+
+.git
+.DS_Store
+
+# секреты остаются на хосте: в контейнер приходят через env
+.env
+.env.*
+!.env.example
+
+# производные данные: собираются из data/vacancies.json
+packages/backend/data/vacancies.enriched.json

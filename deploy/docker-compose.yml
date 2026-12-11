@@ -1,0 +1,24 @@
+name: find-work
+
+# В контейнере — только БД: Postgres + pgvector для локальной разработки.
+# Приложение живёт на хосте (pnpm dev:backend / pnpm dev:client) и читает
+# packages/backend/.env; образы backend/client не держим — пишем на фазе деплоя.
+services:
+  db:
+    image: pgvector/pgvector:pg17
+    container_name: database
+    environment:
+      POSTGRES_DB: findwork
+      POSTGRES_PASSWORD: secret
+    ports:
+      - "5434:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d findwork"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  pgdata:

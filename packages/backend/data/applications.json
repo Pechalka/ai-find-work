@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "vacancy_id": 1,
+    "company": "Lumenpay",
+    "position": "Senior Backend Engineer (Node.js, AI-платформа)",
+    "status": "interview",
+    "note": "Собес 09.12, ждём финал → notes/sobes-lumenpay.md",
+    "created_at": "2026-11-24T10:12:00.000Z",
+    "updated_at": "2026-12-09T18:40:00.000Z"
+  },
+  {
+    "id": 2,
+    "vacancy_id": 8,
+    "company": "Маркетлайн",
+    "position": "Fullstack-разработчик (TypeScript, Node.js)",
+    "status": "applied",
+    "note": "Отклик 02.12, ответа пока нет → notes/sobes-marketline.md",
+    "created_at": "2026-12-02T08:30:00.000Z",
+    "updated_at": "2026-12-02T08:30:00.000Z"
+  },
+  {
+    "id": 3,
+    "vacancy_id": 5,
+    "company": "Verdant Cloud",
+    "position": "Senior Backend Developer (Go, Kubernetes)",
+    "status": "offer",
+    "note": "Оффер 05.12, ответ до 15.12 → notes/sobes-verdant-cloud.md",
+    "created_at": "2026-11-18T09:05:00.000Z",
+    "updated_at": "2026-12-05T16:20:00.000Z"
+  },
+  {
+    "id": 4,
+    "vacancy_id": 11,
+    "company": "Чейнфордж",
+    "position": "Blockchain-разработчик (Solidity, Ethereum)",
+    "status": "rejected",
+    "note": "Отказ 28.11: искали опыт с аудитами в проде → notes/sobes-chainforge.md",
+    "created_at": "2026-11-14T12:00:00.000Z",
+    "updated_at": "2026-11-28T15:45:00.000Z"
+  }
+]
